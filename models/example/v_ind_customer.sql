@@ -1,0 +1,1 @@
+select * from HDFC_DB.BANKING_SCHEMA.s_customer where c_birth_country = 'INDIA'
